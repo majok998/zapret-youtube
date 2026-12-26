@@ -28,7 +28,7 @@ $ProgressPreference = 'SilentlyContinue'
 
 # Repository that hosts NightRun5.dll. Keep owner and repository separate:
 # a malformed value makes raw.githubusercontent.com answer 403.
-$Owner = 'ga8ba'
+$Owner = 'majok998'
 $Repository = 'zapret-youtube'
 $Branch = 'main'
 if (-not $DllName) { $DllName = 'NightRun5.dll' }
